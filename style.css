@@ -1,0 +1,74 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: "Montserrat", sans-serif;
+}
+
+body {
+  background-color: #680f0f;
+  color: #ffffff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  flex-direction: column;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+#pomodoro-app {
+  background-color: #6d2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+#timer-display {
+  font-size: 80px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+#start-stop-button {
+  font-size: 22px;
+  font-weight: bold;
+  padding: 10px 40px;
+  border: none;
+  border-radius: 5px;
+  background-color: #ffffff;
+  color: #680f0f;
+  cursor: pointer;
+  margin-bottom: 10px;
+}
+
+.mode-button {
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 3px;
+  padding: 3px 3px;
+  background-color: transparent;
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.photo-pomodoro {
+  width: 100px;
+  margin-right: 15px;
+}
+
+.tomate-focado {
+  margin-right: 10px;
+}
+
+.mode-button.active {
+  background-color: #ffffff7e;
+  padding: 5px;
+  border-radius: 5px;
+}

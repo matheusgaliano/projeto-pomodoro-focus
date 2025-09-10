@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="stylesheet" href="./style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Arimo:ital,wght@0,400..700;1,400..700&family=Jost:ital,wght@0,100..900;1,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Headline:wght@200..700&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Roboto:ital,wght@0,100..900;1,100..900&family=Story+Script&display=swap"
+      rel="stylesheet"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tomate Focado</title>
+  </head>
+  <header>
+    <img
+      class="photo-pomodoro"
+      src="./assets/img/pomodoro-focus.png"
+      alt="pomodoro"
+    />
+    <h1 class="tomate-focado">Tomate Focado</h1>
+  </header>
+  <body>
+    <div id="pomodoro-app">
+      <div id="mode-buttons">
+        <button class="mode-button active" data-mode="pomodoro">
+          Pomodoro
+        </button>
+        <button class="mode-button" data-mode="shortBreak">Pausa Curta</button>
+        <button class="mode-button" data-mode="longBreak">Pausa Longa</button>
+      </div>
+
+      <div id="timer-display">25:00</div>
+
+      <button id="start-stop-button">INICIAR</button>
+      <p>#HORADEFOCAR</p>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
