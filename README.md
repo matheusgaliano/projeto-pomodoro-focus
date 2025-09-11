@@ -2,7 +2,7 @@
 
 ![Logo](./assets/img/focus-pomodoro.png)
 
-![Pré-visualização do Projeto](caminho/para/uma/imagem.png) Um cronómetro Pomodoro simples e funcional criado para ajudar a manter o foco nos estudos e no trabalho. Este projeto foi desenvolvido como um exercício prático, utilizando as tecnologias essenciais do desenvolvimento web front-end.
+Um cronómetro Pomodoro simples e funcional criado para ajudar a manter o foco nos estudos e no trabalho. Este projeto foi desenvolvido como um exercício prático, utilizando as tecnologias essenciais do desenvolvimento web front-end.
 
 ## ✨ Funcionalidades
 
