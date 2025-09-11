@@ -13,28 +13,33 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Tomate Focado</title>
   </head>
-  <header>
-    <img
-      class="photo-pomodoro"
-      src="./assets/img/pomodoro-focus.png"
-      alt="pomodoro"
-    />
-    <h1 class="tomate-focado">Tomate Focado</h1>
-  </header>
   <body>
-    <div id="pomodoro-app">
-      <div id="mode-buttons">
-        <button class="mode-button active" data-mode="pomodoro">
-          Pomodoro
-        </button>
-        <button class="mode-button" data-mode="shortBreak">Pausa Curta</button>
-        <button class="mode-button" data-mode="longBreak">Pausa Longa</button>
+    <div class="container">
+      <header>
+        <img
+          class="photo-pomodoro"
+          src="./assets/img/pomodoro-focus.png"
+          alt="pomodoro"
+        />
+        <h1 class="tomate-focado">Tomate Focado</h1>
+      </header>
+
+      <div id="pomodoro-app">
+        <div id="mode-buttons">
+          <button class="mode-button active" data-mode="pomodoro">
+            Pomodoro
+          </button>
+          <button class="mode-button" data-mode="shortBreak">
+            Pausa Curta
+          </button>
+          <button class="mode-button" data-mode="longBreak">Pausa Longa</button>
+        </div>
+
+        <div id="timer-display">25:00</div>
+
+        <button id="start-stop-button">INICIAR</button>
+        <p>#HORADEFOCAR</p>
       </div>
-
-      <div id="timer-display">25:00</div>
-
-      <button id="start-stop-button">INICIAR</button>
-      <p>#HORADEFOCAR</p>
     </div>
     <script src="script.js"></script>
   </body>
